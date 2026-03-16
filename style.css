@@ -1,0 +1,90 @@
+body{
+    margin:0;
+    background-color: rgb(64, 98, 87);
+    font-family: Helvetica Neue, sans-serif;
+}
+
+
+
+.inp{
+    display:block;
+    margin:40px auto;
+    padding:12px 22px;
+    border-radius:30px;
+    border:none;
+    outline:none;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    color:white;
+}
+
+
+
+.cards{
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    flex-wrap:wrap;      
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+}
+
+
+
+.card{
+    position:relative;
+    width:200px;
+    height:300px;
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+    flex-shrink:0;      
+}
+
+
+.bg-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+
+.blurred-layer{
+    position:absolute;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    filter:blur(12px);
+
+    mask-image:linear-gradient(to top, black 40%, transparent);
+    -webkit-mask-image:linear-gradient(to top, black 40%, transparent);
+}
+
+
+
+.content{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    color:white;
+    z-index:2;
+}
+
+.content h3{
+    margin:0;
+    font-size:15px;
+}
+
+.content p{
+    margin-top:6px;
+    font-size:13px;
+    opacity:.85;
+}
+
+.inp{
+    background-color: rgb(133, 121, 102);
+    color: aliceblue;
+}
